@@ -1,1 +1,5 @@
-Welcome to the pruebas_automatizadas_entrega_final wiki!
+# E2E Ghost Testing
+
+## Pruebas E2E
+
+### [Pros y Contras Kraken y Cypress](Pruebas-E2E)
