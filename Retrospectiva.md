@@ -1,3 +1,12 @@
+## Equipo 8
+* Esteban Reyes Marcelo
+
+* Johanna Beltran
+
+* Mateo Garzón Restrepo
+
+* Felipe Muñoz
+
 <table>
   <tbody>
     <tr>
